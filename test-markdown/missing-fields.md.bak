@@ -1,0 +1,10 @@
+---
+title: Minimal Document
+---
+
+# Content
+
+This document only has a title. The transformation should add:
+- created (with current timestamp)
+- tags (empty array)
+- published (false)

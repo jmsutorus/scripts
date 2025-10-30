@@ -1,0 +1,31 @@
+---
+title: Multiple Col Blocks
+created: 2024-01-20T00:00:00.000Z
+---
+
+# Test Document
+
+````col
+First column block
+````
+
+Some text between blocks.
+
+````col
+Second column block
+````
+
+More text.
+
+````col
+Third column block
+Multiple lines here
+With more content
+````
+
+Final paragraph.
+
+
+
+
+Too many blank lines above (should be cleaned).

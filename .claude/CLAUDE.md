@@ -1,0 +1,19 @@
+# Persona
+sta
+
+# Project Context
+This is a deno application that can run scripts via a command line
+
+# Directory Structure
+
+- 'scripts/' - stores scripts that can be run
+
+# Commands
+
+'deno task start {script_name}' - runs the scripts
+
+# Context
+
+Always use context7 when I need code generation, setup or configuration steps, or
+library/API documentation. This means you should automatically use the Context7 MCP
+tools to resolve library id and get library docs without me having to explicitly ask.

@@ -1,0 +1,27 @@
+{
+  "tasks": {
+    "dev": "deno run --watch mod.ts",
+    "start": "deno run --allow-all mod.ts",
+    "check": "deno check **/*.ts"
+  },
+  "imports": {
+    "@std/": "jsr:@std/",
+    "@std/cli": "jsr:@std/cli@^1.0.23",
+    "@std/path": "jsr:@std/path@^1.0.8",
+    "@std/fs": "jsr:@std/fs@^1.0.7",
+    "@std/yaml": "jsr:@std/yaml@^1.0.7"
+  },
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 100,
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": false,
+    "proseWrap": "preserve"
+  },
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  }
+}

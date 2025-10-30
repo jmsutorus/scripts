@@ -1,0 +1,18 @@
+---
+title: Document with Old Field Names
+date: 2024-01-15
+author: John Doe
+tags:
+  - example
+  - test
+deprecated_field: This should be removed
+draft: true
+---
+
+# Content
+
+This document has fields that need to be transformed:
+- "date" should be renamed to "created"
+- "deprecated_field" should be removed
+- "draft" should be removed
+- "published" should be added with default value
